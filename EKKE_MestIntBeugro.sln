@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Feladat_246", "Feladat_246\Feladat_246.csproj", "{6C23FCEB-D839-45F5-B682-A6B3CA98A3B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaseClasses", "BaseClasses\BaseClasses.csproj", "{4ACC6613-BFF6-4DED-85FB-DBCE44D1CFE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Feladat_11", "Feladat_11\Feladat_11.csproj", "{C7456126-28E1-43D0-857E-1B9CF5FE6C73}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C23FCEB-D839-45F5-B682-A6B3CA98A3B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C23FCEB-D839-45F5-B682-A6B3CA98A3B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C23FCEB-D839-45F5-B682-A6B3CA98A3B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C23FCEB-D839-45F5-B682-A6B3CA98A3B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4ACC6613-BFF6-4DED-85FB-DBCE44D1CFE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4ACC6613-BFF6-4DED-85FB-DBCE44D1CFE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4ACC6613-BFF6-4DED-85FB-DBCE44D1CFE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4ACC6613-BFF6-4DED-85FB-DBCE44D1CFE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7456126-28E1-43D0-857E-1B9CF5FE6C73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7456126-28E1-43D0-857E-1B9CF5FE6C73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7456126-28E1-43D0-857E-1B9CF5FE6C73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7456126-28E1-43D0-857E-1B9CF5FE6C73}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
